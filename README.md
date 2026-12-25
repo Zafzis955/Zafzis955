@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey folks, I'm Zafzis955 🎧
 
-<!--
-**Zafzis955/Zafzis955** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Automating everything
 
-Here are some ideas to get you started:
+> I break things, then fix them. 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning Kotlin and Dart; Exploring Python.
+
+**What do you do?**
+I'm a test automation engineer. Ship small, ship often. Based in London, United Kingdom.
+
+**What do you work with?**
+`Scala` · `Zig` · `PHP` · `Swift` · `HTML & CSS` · `Kotlin & Android` · `Haskell`.
+
+**Which languages do you speak?**
+Czech & Korean speaker.
+
+**What do you do outside of code?**
+Into synths. Usually outside when the weather cooperates.
+
+**What are you interested in?**
+Mostly clean code and CSS.
